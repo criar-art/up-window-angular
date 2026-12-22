@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { AnimationComponent } from './examples/animation/animation.component';
 import { ModeComponent } from './examples/mode/mode.component';
 import { ActionsComponent } from './examples/actions/actions.component';
@@ -16,6 +16,7 @@ import { ExampleComponent } from './app.example';
         ModeComponent,
         NucleusAngularApp,
     ],
+    changeDetection: ChangeDetectionStrategy.Eager,
     templateUrl: './app.component.html'
 })
 export class AppComponent {

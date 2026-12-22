@@ -1,7 +1,7 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { UpWindowAngularComponent } from '../up-window-angular.component';
 import { By } from '@angular/platform-browser';
-import { Component, signal, WritableSignal } from '@angular/core';
+import { Component, signal, WritableSignal, ChangeDetectionStrategy } from '@angular/core';
 
 @Component({
     template: `
@@ -21,6 +21,7 @@ import { Component, signal, WritableSignal } from '@angular/core';
       </div>
     </up-window-angular>
   `,
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 class HostComponentWithCustomFooter {

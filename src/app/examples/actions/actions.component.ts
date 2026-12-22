@@ -1,4 +1,4 @@
-import { Component, signal, WritableSignal } from '@angular/core';
+import { Component, signal, WritableSignal, ChangeDetectionStrategy } from '@angular/core';
 import { UpWindowAngularModule } from '../../../../projects/up-window-angular/src/public-api';
 import { NucleusBox } from 'nucleus-angular';
 
@@ -6,6 +6,7 @@ import { NucleusBox } from 'nucleus-angular';
     selector: 'examples-actions',
     imports: [UpWindowAngularModule, NucleusBox],
     templateUrl: './actions.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './actions.component.scss'
 })
 export class ActionsComponent {

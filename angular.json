@@ -102,20 +102,21 @@
     "up-window-angular": {
       "projectType": "library",
       "root": "projects/up-window-angular",
-      "sourceRoot": "projects/up-window-angular/src",
+      "sourceRoot": "projects/up-window-angular",
       "prefix": "lib",
       "architect": {
         "build": {
-          "builder": "@angular/build:ng-packagr",
+          "builder": "@angular/build:library",
           "options": {
-            "project": "projects/up-window-angular/ng-package.json"
+            "tsConfig": "projects/up-window-angular/tsconfig.lib.json",
+            "outputPath": "dist/up-window-angular"
           },
           "configurations": {
             "production": {
               "tsConfig": "projects/up-window-angular/tsconfig.lib.prod.json"
             },
             "development": {
-              "tsConfig": "projects/up-window-angular/tsconfig.lib.json"
+              "compilationMode": "full"
             }
           },
           "defaultConfiguration": "production"

@@ -1,10 +1,11 @@
-import { Component, signal, WritableSignal } from '@angular/core';
+import { Component, signal, WritableSignal, ChangeDetectionStrategy } from '@angular/core';
 import { UpWindowAngularModule } from '../../../../projects/up-window-angular/src/public-api';
 import { NucleusBox } from 'nucleus-angular';
 
 @Component({
     selector: 'examples-animation',
     imports: [UpWindowAngularModule, NucleusBox],
+    changeDetection: ChangeDetectionStrategy.Eager,
     templateUrl: './animation.component.html',
 })
 export class AnimationComponent {
