@@ -12,6 +12,7 @@ import {
   ViewChild,
   effect,
   ChangeDetectorRef,
+  ChangeDetectionStrategy
 } from '@angular/core';
 
 @Component({
@@ -24,6 +25,7 @@ import {
         './up-window-angular.btn.scss',
     ],
     encapsulation: ViewEncapsulation.None,
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class UpWindowAngularComponent implements OnInit, OnDestroy {
