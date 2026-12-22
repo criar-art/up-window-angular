@@ -1,4 +1,5 @@
 import { Component, ChangeDetectionStrategy } from '@angular/core';
+import type { NucleusPackageManager } from 'nucleus-angular';
 import { AnimationComponent } from './examples/animation/animation.component';
 import { ModeComponent } from './examples/mode/mode.component';
 import { ActionsComponent } from './examples/actions/actions.component';
@@ -24,6 +25,7 @@ export class AppComponent {
   public angularVersion;
   public configNucleus: {
     name: string;
+    packageManagers: NucleusPackageManager[];
     github: string;
     npm: string;
     appVersion: string;
@@ -36,6 +38,7 @@ export class AppComponent {
     this.angularVersion = pkg.dependencies?.['@angular/core'].replace('^', '');
     this.configNucleus = {
       name: 'up-window-angular',
+      packageManagers: ['pnpm', 'yarn', 'bun'],
       github: 'https://github.com/criar-art/up-window-angular',
       npm: 'https://www.npmjs.com/package/up-window-angular',
       appVersion: this.appVersion,
