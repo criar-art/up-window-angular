@@ -1,27 +1,23 @@
-export const ExampleComponent = `// Example Component
-import { Component } from '@angular/core';
-import { signal, WritableSignal } from 'signals';
-import UpWindowAngularModule from 'up-window-angular';
+export const ExampleComponent = `import { Component, signal } from '@angular/core';
+import { UpWindowAngularModule } from 'up-window-angular';
 
 @Component({
   selector: 'app-window-example',
+  imports: [UpWindowAngularModule],
   template: \`
-<button (click)="openWindowExample()">
-  Open Window Example
-</button>
+    <button type="button" (click)="isOpen.set(true)">
+      Open window
+    </button>
 
-<up-window-angular
-  [isOpen]="isWindowState"
-  title="Window Title"
-  subtitle="This is the subtitle of the window."
->
-  Window Example content!
-</up-window-angular>\`,
+    <up-window-angular
+      [isOpen]="isOpen"
+      title="Window title"
+      subtitle="This is the subtitle of the window."
+    >
+      Window content!
+    </up-window-angular>
+  \`,
 })
 export class WindowExampleComponent {
-  isWindowState: WritableSignal<boolean> = signal(false);
-
-  openWindowExample() {
-    this.isWindowState.set(true);
-  }
-}`
+  isOpen = signal(false);
+}`;
