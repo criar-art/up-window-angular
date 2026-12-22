@@ -48,7 +48,7 @@ export class AppComponent {
         },
         {
           name: 'Usage',
-          language: 'tsx',
+          language: 'typescript',
           content: ExampleComponent,
         },
       ],

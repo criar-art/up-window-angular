@@ -1,3 +1,9 @@
+// The window is appended to <body>, outside the nucleus shell, so it does
+// not inherit the shell font: give the whole page the same font.
+body {
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
 .button-modal-example {
   background: var(--primary);
   display: flex;
@@ -81,4 +87,8 @@
   .examples-container {
     grid-template-columns: 1fr;
   }
+}
+
+.up-window-header {
+  gap: 0.35rem;
 }
